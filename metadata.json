@@ -1,0 +1,6 @@
+{
+  "name": "Supermarket Wars",
+  "description": "A 3D economic simulation where three independent AI agents operate competing supermarkets through a strict manual JSON file workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
